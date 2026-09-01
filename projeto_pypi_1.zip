@@ -1,0 +1,14 @@
+dio-desafio-pacote-processamento-imagem/
+
+│
+├── processamento_imagem/
+│   ├── __init__.py
+│   ├── combinar.py
+│   ├── transformar.py
+│   ├── plot.py
+│   └── utils.py
+│
+├── README.md
+├── requirements.txt
+├── setup.py
+├── .gitignore
